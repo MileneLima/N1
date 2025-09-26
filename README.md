@@ -1,4 +1,4 @@
-# Dashboard de Análise de Voos - Aviação Brasileira
+# Estudo de Atrasos em Voos Comerciais no Brasil
 
 ## Visão Geral
 
@@ -64,7 +64,7 @@
 Com o ambiente virtual ativo, rode o comando abaixo no terminal:
 
 ```bash
-streamlit run app.py
+streamlit run index.py
 ```
 
 A aplicação será carregada automaticamente no navegador. 🚀

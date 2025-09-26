@@ -66,7 +66,7 @@ h2 { font-size: 22px; }
 # -------- FUNÇÃO DE CARGA --------
 @st.cache_data
 def carregar_dataset():
-    arquivos = {2022: 'dataset/VRA2022.csv', 2023: 'dataset/VRA2023.csv', 2024: 'dataset/VRA2024.csv'}
+    arquivos = {2022: 'base/22.csv', 2023: 'base/23.csv', 2024: 'base/24.csv'}
     dfs = []
     for ano, caminho in arquivos.items():
         try:
@@ -76,7 +76,7 @@ def carregar_dataset():
         except Exception:
             continue
     if not dfs:
-        st.error("⚠️ Nenhum CSV encontrado. Coloque os arquivos na pasta `dataset/`.")
+        st.error("⚠️ Nenhum CSV encontrado. Coloque os arquivos na pasta `base/`.")
         st.stop()
     df = pd.concat(dfs, ignore_index=True)
     if 'Situação Voo' in df.columns:
